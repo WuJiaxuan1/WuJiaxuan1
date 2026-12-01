@@ -1,0 +1,36 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Career Pathfinder 职业规划智能体</title>
+  <desc id="desc">使用 GraphRAG、FSM Agent 和确定性匹配规则组织简历画像、人岗匹配、职业路径、AI 咨询和报告生成。</desc>
+  <defs>
+    <linearGradient id="card" x1="80" y1="30" x2="1510" y2="530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F7FB"/>
+      <stop offset="1" stop-color="#E9EDF7"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1600" height="560" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#24345F" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .eyebrow { font: 700 16px "Noto Sans SC", "Microsoft YaHei", sans-serif; letter-spacing: 2px; fill: #747C94; }
+      .title { font: 700 50px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #202B4D; letter-spacing: -1.2px; }
+      .subtitle { font: 600 27px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #4C5F8A; }
+      .body { font: 400 26px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #444F68; }
+      .stack { font: 500 18px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #78819A; letter-spacing: .4px; }
+      .button { font: 700 24px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #F7F8FE; }
+      .watermark { font: 800 170px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #435A9A; }
+    </style>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="18" y="18" width="1564" height="524" rx="40" fill="url(#card)" stroke="#D8DEEE" stroke-width="1.5"/>
+  </g>
+  <rect x="48" y="74" width="7" height="92" rx="3.5" fill="#435A9A"/>
+  <text x="78" y="75" class="eyebrow">04 / CAREER INTELLIGENCE</text>
+  <text x="78" y="139" class="title">Career Pathfinder｜职业规划智能体</text>
+  <text x="78" y="181" class="subtitle">GraphRAG + Agent + 确定性规则</text>
+  <text x="78" y="237" class="body">覆盖简历画像、人岗匹配、职业路径、AI 咨询和报告生成的可解释职业规划流程。</text>
+  <text x="78" y="275" class="body">GraphRAG 提供岗位知识 grounding，FSM Agent 组织工具调用，规则层统一四维评分与红线。</text>
+  <text x="78" y="313" class="body">公开 Demo 在缺少模型、图谱或授权数据时仍可降级运行。</text>
+  <text x="78" y="386" class="stack">FASTAPI　·　VUE 3　·　GRAPHRAG　·　FSM AGENT　·　FAISS　·　POSTGRESQL / REDIS</text>
+  <rect x="1268" y="363" width="256" height="68" rx="34" fill="#435A9A"/>
+  <text x="1396" y="405" text-anchor="middle" class="button">查看项目　→</text>
+  <text x="1510" y="182" text-anchor="end" class="watermark" opacity=".045">04</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">枫叶精灵随身文旅导览智能体</title>
+  <desc id="desc">面向栖霞山的软硬件一体导览系统，包含手机网页、StopWatch 终端、小智语音、Node.js API、高德地图、MCP 和 3D 打印。</desc>
+  <defs>
+    <linearGradient id="card" x1="80" y1="30" x2="1510" y2="530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCF8EF"/>
+      <stop offset="1" stop-color="#F2ECDF"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1600" height="560" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#5C4730" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .eyebrow { font: 700 16px "Noto Sans SC", "Microsoft YaHei", sans-serif; letter-spacing: 2px; fill: #8A7C68; }
+      .title { font: 700 50px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #43372A; letter-spacing: -1.2px; }
+      .subtitle { font: 600 27px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #6D5B45; }
+      .body { font: 400 26px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #554A3D; }
+      .stack { font: 500 18px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #8C7E69; letter-spacing: .4px; }
+      .button { font: 700 24px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #FFF9ED; }
+      .watermark { font: 800 170px "Noto Sans SC", "Microsoft YaHei", sans-serif; fill: #7B5B3C; }
+    </style>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="18" y="18" width="1564" height="524" rx="40" fill="url(#card)" stroke="#E5DBCA" stroke-width="1.5"/>
+  </g>
+  <rect x="48" y="74" width="7" height="92" rx="3.5" fill="#7B5B3C"/>
+  <text x="78" y="75" class="eyebrow">02 / TOURISM × DEVICE</text>
+  <text x="78" y="139" class="title">枫叶精灵｜随身文旅导览智能体</text>
+  <text x="78" y="181" class="subtitle">栖霞山软硬件一体导览系统</text>
+  <text x="78" y="237" class="body">手机网页、StopWatch 终端与小智语音共享同一行程，Node.js API 管理路线、配对与 SSE。</text>
+  <text x="78" y="275" class="body">终端经 Chromium 与高德拉取下一站地图，小智云经 WSS / MCP 调用行程工具。</text>
+  <text x="78" y="313" class="body">完成 App、设备协议、Blender 外壳建模与 3D 打印的完整交付。</text>
+  <text x="78" y="386" class="stack">REACT / VITE　·　NODE.JS　·　MCP　·　AMAP　·　SQLITE　·　BLENDER</text>
+  <rect x="1268" y="363" width="256" height="68" rx="34" fill="#7B5B3C"/>
+  <text x="1396" y="405" text-anchor="middle" class="button">查看项目　→</text>
+  <text x="1510" y="182" text-anchor="end" class="watermark" opacity=".045">02</text>
+</svg>
